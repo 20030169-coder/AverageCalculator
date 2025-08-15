@@ -1,9 +1,9 @@
 ﻿using System;
 
-
 namespace Average
 {
-    class program
+    // CHANGED #1: Capitalized the class name to follow C# convention
+    class Program
     {
         static void Main(string[] args)
         {
@@ -16,10 +16,12 @@ namespace Average
                 total = total + grade;
                 gradecounter = gradecounter + 1;
             }
-            Console.WriteLine("The average of the class is: " + total / 5.0);
+            // CHANGED #2: Format the average to 2 decimal places
+            Console.WriteLine($"The average of the class is: {(total / 5.0):F2}");
             Console.Read();
         }
     }
 }
+
 
 
